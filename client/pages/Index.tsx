@@ -43,11 +43,9 @@ function useCountUp(end: number, duration: number = 2000, suffix: string = "") {
     const animate = () => {
       const now = Date.now();
       const progress = Math.min((now - startTime) / duration, 1);
-
-      // Easing function for smooth animation
-      const easeOutQuart = 1 - Math.pow(1 - progress, 4);
-      const current = Math.floor(easeOutQuart * end);
-
+  // Easing function for smooth animation
+  const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+  const current = Math.floor(easeOutQuart * end);
       setCount(current);
 
       if (progress < 1) {
@@ -103,7 +101,10 @@ export default function Index() {
     terms: false
   });
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
+<<<<<<< HEAD
   const [isExpertiseModalOpen, setIsExpertiseModalOpen] = useState(false);
+=======
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
 
   // Fetch services and projects from API with optimization
   useEffect(() => {
@@ -169,6 +170,7 @@ export default function Index() {
       {/* Navigation Component */}
       <Navigation />
 
+<<<<<<< HEAD
       {/* Services Modal */}
       <Suspense fallback={null}>
         <ServicesModal
@@ -177,43 +179,71 @@ export default function Index() {
         />
       </Suspense>
 
+=======
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
       {/* Hero Section */}
       <section className="relative min-h-[100svh] pt-[40px] sm:pt-[50px] md:pt-[60px] lg:pt-[70px] pb-8 sm:pb-12 md:pb-16 lg:pb-20 overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0 w-full h-full">
+<<<<<<< HEAD
           <img
             src="/video/Colonical_background_image.jpeg"
+=======
+          <img 
+            src="/video/image122.png" 
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
             alt="Background"
             loading="eager"
             fetchPriority="high"
             className="w-full h-full object-cover object-center"
           />
         </div>
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
         <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-12 max-w-7xl relative z-10">
           <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 items-center">
             {/* Hero Content */}
             <div className="space-y-4 sm:space-y-6 md:space-y-8 lg:space-y-10">
               {/* Badge */}
+<<<<<<< HEAD
               <div className="inline-flex items-center px-4 sm:px-5 md:px-6 lg:px-[25px] py-2 sm:py-2.5 md:py-3 rounded-[14px] sm:rounded-[16px] md:rounded-[18px] lg:rounded-[20px] border border-colonial-gold bg-colonial-gold/10 mt-16 sm:mt-20 md:mt-24 lg:mt-28">
                 <span className="text-[#0B1F3B] font-semibold text-[11px] sm:text-xs md:text-[13px]">
+=======
+              <div className="inline-flex items-center px-4 sm:px-5 md:px-6 lg:px-[25px] py-2 sm:py-2.5 md:py-3 rounded-[14px] sm:rounded-[16px] md:rounded-[18px] lg:rounded-[20px] border border-colonial-gold bg-colonial-gold/10">
+                <span className="text-black font-semibold text-[11px] sm:text-xs md:text-[13px]">
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                   ✦ 15+ Years Excellence
                 </span>
               </div>
 
               {/* Main Heading */}
               <div className="space-y-2 md:space-y-3">
+<<<<<<< HEAD
                 <h1 className="hero-title text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[56px] font-bold text-[#0B1F3B] leading-tight md:leading-[1.1] lg:leading-[62px]">
                   Engineering Excellence
                 </h1>
                 <div className="w-[100px] sm:w-[140px] md:w-[180px] lg:w-[200px] h-[8px] sm:h-[10px] md:h-[12px] lg:h-[14px] bg-colonial-gold rounded-[3px] shadow-lg" />
                 <h2 className="text-base sm:text-lg md:text-xl lg:text-[22px] font-semibold text-[#0B1F3B]">
+=======
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[56px] font-bold text-black leading-tight md:leading-[1.1] lg:leading-[62px]">
+                  Engineering Excellence
+                </h1>
+                <div className="w-[100px] sm:w-[140px] md:w-[180px] lg:w-[200px] h-[8px] sm:h-[10px] md:h-[12px] lg:h-[14px] bg-colonial-gold rounded-[3px] shadow-lg" />
+                <h2 className="text-base sm:text-lg md:text-xl lg:text-[22px] font-semibold text-black">
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                   Building the Future Since 2010
                 </h2>
               </div>
 
               {/* Description */}
+<<<<<<< HEAD
               <p className="text-xs sm:text-sm md:text-base lg:text-[16px] text-[#0B1F3B] leading-relaxed md:leading-[24px] lg:leading-[26px] max-w-xl">
+=======
+              <p className="text-xs sm:text-sm md:text-base lg:text-[16px] text-black leading-relaxed md:leading-[24px] lg:leading-[26px] max-w-xl">
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                 We don't just design solutions, we redefine possibilities. Our passionate, innovative teams partner with clients to turn challenges into bold, practical outcomes through cutting-edge BIM technology and precision engineering.
               </p>
 
@@ -222,8 +252,36 @@ export default function Index() {
                 <a href="#contact" className="px-5 sm:px-6 md:px-8 lg:px-[45px] py-2.5 sm:py-3 md:py-3.5 lg:py-4 rounded-[20px] sm:rounded-[22px] md:rounded-[26px] lg:rounded-[28px] bg-colonial-gold text-colonial-navy font-semibold text-xs sm:text-sm md:text-base lg:text-[15px] hover:bg-colonial-gold/90 transition-colors text-center shadow-xl">
                   Get Started →
                 </a>
+<<<<<<< HEAD
               </div>
             </div>
+=======
+                <button 
+                  onClick={() => {
+                    const element = document.getElementById('site-visit');
+                    element?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }}
+                  className="px-5 sm:px-6 md:px-8 lg:px-[40px] py-2.5 sm:py-3 md:py-3.5 lg:py-4 rounded-[20px] sm:rounded-[22px] md:rounded-[26px] lg:rounded-[28px] border-2 border-colonial-navy bg-white text-colonial-navy font-semibold text-xs sm:text-sm md:text-base lg:text-[15px] hover:bg-colonial-navy hover:text-white transition-colors"
+                >
+                  ▶ Watch Demo
+                </button>
+              </div>
+            </div>
+
+            {/* 3D Building Model */}
+            <div className="h-[300px] sm:h-[400px] md:h-[450px] lg:h-[500px] xl:h-[600px] mt-6 sm:mt-8 lg:mt-0 hidden sm:block">
+              <Suspense fallback={
+                <div className="w-full h-full flex items-center justify-center bg-gray-50 rounded-lg">
+                  <div className="text-center">
+                    <div className="w-10 h-10 sm:w-12 sm:h-12 border-4 border-colonial-gold border-t-transparent rounded-full animate-spin mx-auto mb-2"></div>
+                    <p className="text-colonial-gray text-xs sm:text-sm">Loading 3D Model...</p>
+                  </div>
+                </div>
+              }>
+                <BuildingModel />
+              </Suspense>
+            </div>
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
           </div>
 
           {/* Quick Stats */}
@@ -264,7 +322,11 @@ export default function Index() {
       </section>
 
       {/* Services Section */}
+<<<<<<< HEAD
       <section className="py-8 md:py-12 bg-white">
+=======
+      <section className="py-12 md:py-16 lg:py-20 bg-white">
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
         <div className="container mx-auto px-4 md:px-8 lg:px-12 max-w-7xl">
           {/* Section Header */}
           <div className="text-center space-y-4 md:space-y-6 lg:space-y-8 mb-10 md:mb-14 lg:mb-16">
@@ -279,6 +341,7 @@ export default function Index() {
           {/* Services Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {services.length > 0 ? (
+<<<<<<< HEAD
               services.map((service) => {
                 // Map service IDs to their specific page routes
                 const serviceRoutes: Record<string, string> = {
@@ -412,6 +475,127 @@ export default function Index() {
                   </div>
                 </Link>
               </>
+=======
+              services.map((service) => (
+                <Link 
+                  key={service.id}
+                  to={`/services/${service.id}`}
+                  className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-white hover:shadow-lg transition-all block"
+                >
+                  <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-colonial-blue/10 mb-6 md:mb-8">
+                    <div className="text-3xl md:text-[36px]">{service.icon}</div>
+                  </div>
+                  <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                    {service.title}
+                  </h3>
+                  <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                    {service.description}
+                  </p>
+                  <div className="text-colonial-blue text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                    →
+                  </div>
+                </Link>
+              ))
+            ) : (
+              // Fallback hardcoded services
+              <>
+            {/* Site Planning */}
+            <Link to="/site-planning" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-blue/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">📐</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                Site Planning
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Strategic site analysis and master planning for optimal land utilization
+              </p>
+              <div className="text-colonial-blue text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+
+            {/* Architectural Design */}
+            <Link to="/architectural-design" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-purple/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">🏛️</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                Architectural Design
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Innovative architectural & structural design solutions
+              </p>
+              <div className="text-colonial-purple text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+
+            {/* Road Design */}
+            <Link to="/road-design" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-orange/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">🛣️</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                Road Design
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Advanced highway & urban infrastructure design
+              </p>
+              <div className="text-colonial-orange text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+
+            {/* BIM Services */}
+            <Link to="/bim-services" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-green/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">🏗️</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                BIM Services
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Cutting-edge 3D modeling & clash detection
+              </p>
+              <div className="text-colonial-green text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+
+            {/* MEP with BIM */}
+            <Link to="/mep-services" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-red/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">⚡</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                MEP with BIM
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Integrated mechanical, electrical & plumbing coordination
+              </p>
+              <div className="text-colonial-red text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+
+            {/* BIM Consulting */}
+            <Link to="/services" className="group p-6 md:p-7 lg:p-[30px] rounded-[20px] md:rounded-[22px] lg:rounded-[24px] border border-[#EBEBEB] bg-colonial-navy/8 hover:shadow-lg transition-all block">
+              <div className="inline-flex p-4 md:p-[17px] rounded-[16px] md:rounded-[18px] bg-white mb-6 md:mb-8">
+                <div className="text-3xl md:text-[36px]">🎯</div>
+              </div>
+              <h3 className="text-xl md:text-2xl lg:text-[24px] font-bold text-colonial-navy mb-3 md:mb-4 lg:mb-5">
+                BIM Consulting
+              </h3>
+              <p className="text-sm md:text-[15px] text-colonial-gray leading-relaxed md:leading-[24px] mb-6 md:mb-8">
+                Expert guidance for BIM implementation & workflows
+              </p>
+              <div className="text-colonial-navy text-xl md:text-2xl font-bold group-hover:translate-x-1 transition-transform">
+                →
+              </div>
+            </Link>
+            </>
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
             )}
           </div>
         </div>
@@ -700,8 +884,13 @@ export default function Index() {
               projects.map((project) => (
                 <div key={project.id} className="group relative rounded-[24px] overflow-hidden shadow-lg hover:shadow-2xl transition-all">
                   <div className="h-80 bg-gradient-to-br from-colonial-blue/10 to-colonial-blue/20 overflow-hidden">
+<<<<<<< HEAD
                     <img
                       src={project.image}
+=======
+                    <img 
+                      src={project.image} 
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                       alt={project.title}
                       loading="lazy"
                       className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
@@ -720,6 +909,7 @@ export default function Index() {
             ) : (
               // Fallback hardcoded projects
               <>
+<<<<<<< HEAD
                 {/* Residential Project */}
                 <div className="group relative rounded-[24px] overflow-hidden shadow-lg hover:shadow-2xl transition-all">
                   <div className="h-80 bg-gradient-to-br from-colonial-orange/10 to-colonial-orange/20 overflow-hidden">
@@ -780,12 +970,79 @@ export default function Index() {
                   </div>
                 </div>
               </>
+=======
+            {/* Residential Project */}
+            <div className="group relative rounded-[24px] overflow-hidden shadow-lg hover:shadow-2xl transition-all">
+              <div className="h-80 bg-gradient-to-br from-colonial-orange/10 to-colonial-orange/20 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800" 
+                  alt="Residential Development"
+                  loading="lazy"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-6">
+                <div className="text-colonial-gold text-xs font-bold tracking-[2px] mb-2">RESIDENTIAL</div>
+                <h3 className="text-2xl font-bold text-white mb-2">Harbor View Residences</h3>
+                <p className="text-gray-200 text-sm mb-4">300-unit waterfront development with modern amenities</p>
+                <Link to="/projects" className="inline-flex items-center text-colonial-gold font-semibold hover:gap-2 transition-all">
+                  View Project <span className="ml-1">→</span>
+                </Link>
+              </div>
+            </div>
+
+            {/* Commercial Project */}
+            <div className="group relative rounded-[24px] overflow-hidden shadow-lg hover:shadow-2xl transition-all">
+              <div className="h-80 bg-gradient-to-br from-colonial-purple/10 to-colonial-purple/20 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800" 
+                  alt="Commercial Tower"
+                  loading="lazy"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-6">
+                <div className="text-colonial-gold text-xs font-bold tracking-[2px] mb-2">COMMERCIAL</div>
+                <h3 className="text-2xl font-bold text-white mb-2">Skyline Corporate Tower</h3>
+                <p className="text-gray-200 text-sm mb-4">500,000 sq ft mixed-use development</p>
+                <Link to="/projects" className="inline-flex items-center text-colonial-gold font-semibold hover:gap-2 transition-all">
+                  View Project <span className="ml-1">→</span>
+                </Link>
+              </div>
+            </div>
+
+            {/* Infrastructure Project */}
+            <div className="group relative rounded-[24px] overflow-hidden shadow-lg hover:shadow-2xl transition-all">
+              <div className="h-80 bg-gradient-to-br from-colonial-blue/10 to-colonial-blue/20 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800" 
+                  alt="Transit Center"
+                  loading="lazy"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-6">
+                <div className="text-colonial-gold text-xs font-bold tracking-[2px] mb-2">INFRASTRUCTURE</div>
+                <h3 className="text-2xl font-bold text-white mb-2">Metropolitan Transit Center</h3>
+                <p className="text-gray-200 text-sm mb-4">250,000 sq ft multimodal transportation hub</p>
+                <Link to="/projects" className="inline-flex items-center text-colonial-gold font-semibold hover:gap-2 transition-all">
+                  View Project <span className="ml-1">→</span>
+                </Link>
+              </div>
+            </div>
+            </>
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
             )}
           </div>
 
           <div className="text-center mt-12">
+<<<<<<< HEAD
             <Link
               to="/projects"
+=======
+            <Link 
+              to="/projects" 
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
               className="inline-block px-10 py-4 rounded-[35px] bg-colonial-navy text-colonial-gold font-semibold hover:bg-colonial-navy/90 transition-colors"
             >
               View All Projects →
@@ -798,7 +1055,11 @@ export default function Index() {
       <section className="relative py-12 md:py-16 lg:py-20 bg-colonial-light-bg overflow-hidden">
         {/* Decorative Elements */}
         <div className="absolute top-0 right-0 w-[500px] md:w-[700px] h-[500px] md:h-[700px] bg-colonial-gold/5 rounded-full pointer-events-none -translate-y-1/2 translate-x-1/2" />
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
         <div className="container mx-auto px-4 md:px-8 lg:px-12 max-w-7xl relative z-10">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
@@ -860,8 +1121,13 @@ export default function Index() {
 
               {/* CTA Button */}
               <div className="pt-4">
+<<<<<<< HEAD
                 <Link
                   to="/about"
+=======
+                <Link 
+                  to="/about" 
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                   className="inline-block px-8 py-4 rounded-[28px] bg-colonial-navy text-colonial-gold font-semibold hover:bg-colonial-navy/90 transition-colors"
                 >
                   Learn More About Us →
@@ -943,7 +1209,11 @@ export default function Index() {
                 ]}
                 autoPlayInterval={3000}
               />
+<<<<<<< HEAD
 
+=======
+              
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
               {/* Floating Stats Card */}
               <div className="absolute -bottom-6 -left-6 bg-white rounded-[20px] p-6 shadow-xl border border-colonial-border">
                 <div className="text-3xl font-bold text-colonial-navy mb-1">500+</div>
@@ -1025,7 +1295,11 @@ export default function Index() {
                 Something went wrong. Please try again.
               </div>
             )}
+<<<<<<< HEAD
 
+=======
+            
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
             <div className="grid md:grid-cols-2 gap-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-semibold text-colonial-navy mb-2">
@@ -1138,9 +1412,15 @@ export default function Index() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             {/* Logo and Description */}
             <div className="lg:col-span-2">
+<<<<<<< HEAD
               <img
                 src="/images/Colonial Consultants LOGO.svg"
                 alt="Colonial Consultants Logo"
+=======
+              <img 
+                src="/images/Colonial Consultants LOGO.svg" 
+                alt="Colonial Consultants Logo" 
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
                 className="h-12 mb-4 brightness-0 invert"
               />
               <p className="text-gray-400 text-sm leading-relaxed mb-4">

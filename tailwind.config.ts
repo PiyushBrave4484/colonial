@@ -61,7 +61,7 @@ export default {
         colonial: {
           navy: "#1B2B4D",
           darkNavy: "#0B1F3B",
-          gold: "#F2C94C",
+          gold: "#F4C753",
           blue: "#4DA8D9",
           purple: "#8F45AD",
           orange: "#F29C12",

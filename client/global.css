@@ -126,18 +126,30 @@
     overflow-x: auto;
     white-space: pre;
   }
+<<<<<<< HEAD
 
+=======
+  
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
   /* Smooth scrolling */
   html {
     scroll-behavior: smooth;
   }
+<<<<<<< HEAD
 
+=======
+  
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
   /* Performance optimizations */
   * {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+<<<<<<< HEAD
 
+=======
+  
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
   /* Hardware acceleration for smooth animations */
   .animate-spin,
   .transition-all,
@@ -147,10 +159,16 @@
     transform: translateZ(0);
     backface-visibility: hidden;
   }
+<<<<<<< HEAD
 
   /* Reduce animations for users who prefer reduced motion */
   @media (prefers-reduced-motion: reduce) {
 
+=======
+  
+  /* Reduce animations for users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
     *,
     *::before,
     *::after {
@@ -158,14 +176,21 @@
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
     }
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
     html {
       scroll-behavior: auto;
     }
   }
 }
+<<<<<<< HEAD
 
 .hero-title:hover {
   color: #0B1F3B;
   transition: 0.3s ease;
 }
+=======
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b

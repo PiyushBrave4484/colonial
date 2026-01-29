@@ -27,7 +27,10 @@ import AdminTestimonials from "./pages/AdminTestimonials";
 import AdminTeam from "./pages/AdminTeam";
 import AdminProjectCaseStudy from "./pages/AdminProjectCaseStudy";
 import ProjectCaseStudy from "./pages/ProjectCaseStudy";
+<<<<<<< HEAD
 import ScrollToTop from "./components/ScrollToTop";
+=======
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
 
 const queryClient = new QueryClient();
 
@@ -42,7 +45,10 @@ const App = () => (
           v7_relativeSplatPath: true
         }}
       >
+<<<<<<< HEAD
         <ScrollToTop />
+=======
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/services" element={<Services />} />
@@ -57,7 +63,11 @@ const App = () => (
           <Route path="/survey-post-processing" element={<SurveyPostProcessing />} />
           <Route path="/bim-services" element={<BimServices />} />
           <Route path="/onsite-services" element={<OnsiteServices />} />
+<<<<<<< HEAD
 
+=======
+          
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
           {/* Admin Routes */}
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
@@ -67,7 +77,11 @@ const App = () => (
           <Route path="/admin/testimonials" element={<AdminTestimonials />} />
           <Route path="/admin/team" element={<AdminTeam />} />
           <Route path="/admin/case-studies" element={<AdminProjectCaseStudy />} />
+<<<<<<< HEAD
 
+=======
+          
+>>>>>>> 5654cb2de968f598a919206a3ea88affe0c6968b
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
